@@ -1,0 +1,14 @@
+{
+  "nome": "Empresa Exemplo",
+  "site": "https://exemplo.com",
+  "cores": {
+    "primaria": "#2563EB",
+    "secundaria": "#0F172A",
+    "destaque": "#F59E0B",
+    "fundo": "#FFFFFF",
+    "texto": "#111827",
+    "apoio": ["#7CDEF8", "#94ABFF", "#BC83FF", "#FC7EBB"]
+  },
+  "fontes": {"titulo": "Inter", "texto": "Inter"},
+  "logo": {"claro": "logo-claro.svg", "escuro": "logo-escuro.svg"}
+}

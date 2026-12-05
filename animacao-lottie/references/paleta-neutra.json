@@ -1,0 +1,51 @@
+{
+  "claro": {
+    "tinta": "#000000",
+    "superficie": "#DEE8FC",
+    "secundaria": "#82A6F4",
+    "principal": "#2563EB",
+    "rampa": [
+      "#0B2D76",
+      "#1145B8",
+      "#2563EB",
+      "#4A7EEE",
+      "#82A6F4"
+    ],
+    "fundo": "#FFFFFF",
+    "linha": "#1145B8",
+    "serie": [
+      "#F59E0B",
+      "#EB4A25",
+      "#2563EB",
+      "#25EBAD",
+      "#82A6F4"
+    ],
+    "acento": "#F59E0B",
+    "acento_alerta": "#EF4444"
+  },
+  "escuro": {
+    "tinta": "#FFFFFF",
+    "superficie": "#09193B",
+    "secundaria": "#82A6F4",
+    "principal": "#2563EB",
+    "rampa": [
+      "#1145B8",
+      "#2563EB",
+      "#4A7EEE",
+      "#6692F1",
+      "#8CADF4"
+    ],
+    "fundo": "#000000",
+    "linha": "#82A6F4",
+    "serie": [
+      "#F59E0B",
+      "#EB4A25",
+      "#2563EB",
+      "#25EBAD",
+      "#82A6F4"
+    ],
+    "acento": "#F59E0B",
+    "acento_alerta": "#EF4444"
+  },
+  "_leia": "Paleta neutra de exemplo (azul). Gere a da sua marca com scripts/paleta_de_marca.py a partir do marca.json; ajuste a mao se a marca tiver regras de cor proprias. A animacao fica transparente; o fundo da peca e branco ou preto puro. Chaves: fundo e linha por tema; serie = cores para nos de categoria; acento = destino/conquista; acento_alerta = risco."
+}
